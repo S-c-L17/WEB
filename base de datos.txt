@@ -1,0 +1,19 @@
+CREATE DATABASE drogas;
+CREATE TABLE registros (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100),
+    edad INT,
+    tipo_droga VARCHAR(100),
+    frecuencia VARCHAR(100),
+    comentario TEXT,
+    fecha TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE encuesta (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100),
+    problema VARCHAR(50),
+    informacion VARCHAR(50),
+    preparado VARCHAR(50),
+    escuela VARCHAR(50)
+);
